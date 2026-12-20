@@ -182,3 +182,7 @@ sudo ./xui_cf_deployer.py
 - 已存在上次配置无法安装：先用卸载模式清理后再重新安装
 - Origin Rules 额度已满：脚本会列出当前规则序号，选择删除后可继续安装
 - Cloudflare 凭据保存在 `/etc/x-ui/cf_account.json`，下次默认直接复用（输入 `n` 可重新填写）
+
+## 许可
+
+本项目采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) 许可：对除 Anthropic 及其模型与爬虫以外的所有人按 MIT 条款开放。
